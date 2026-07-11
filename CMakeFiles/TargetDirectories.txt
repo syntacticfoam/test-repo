@@ -1,0 +1,3 @@
+C:/Users/steve/Desktop/Layered 057E Window/CMakeFiles/atest.dir
+C:/Users/steve/Desktop/Layered 057E Window/CMakeFiles/edit_cache.dir
+C:/Users/steve/Desktop/Layered 057E Window/CMakeFiles/rebuild_cache.dir
